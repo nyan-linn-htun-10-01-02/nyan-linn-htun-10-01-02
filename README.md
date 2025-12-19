@@ -1,4 +1,4 @@
-# Hi, I'm R.I.D
+# Hi, I'm Nyan Linn Htun
 
 Java Developer with experience in backend development.
 Focused on clean architecture, scalable systems, and modern tooling.
